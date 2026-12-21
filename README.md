@@ -13,12 +13,44 @@ A consent platform used by banks and airlines, a diagram tool for engineers, mob
 
 ## Products
 
-<p align="center">
-  <a href="https://getarchboard.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/archboard-koyu.webp"><img src="img/archboard-acik.webp" width="100%" alt="Archboard: architecture diagrams that a team and its AI agents edit together, live, on one canvas."></picture></a>
-  <a href="https://zembil.halil.works"><picture><source media="(prefers-color-scheme: dark)" srcset="img/zembil-koyu.webp"><img src="img/zembil-acik.webp" width="100%" alt="Zembil: a native Mac terminal that drops down over every window with one key. Free and open source."></picture></a>
-  <a href="https://cosmicchemistry.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/kimya-koyu.webp"><img src="img/kimya-acik.webp" width="50%" alt="Cosmic Chemistry: from one hydrogen atom to all 118 elements. A game based on real chemistry."></picture></a><a href="https://orbitking.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/orbit-koyu.webp"><img src="img/orbit-acik.webp" width="50%" alt="Orbit King: a gravity duel. Bend three rockets around planets and black holes."></picture></a>
-  <a href="https://getserica.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/serica-koyu.webp"><img src="img/serica-acik.webp" width="50%" alt="Serica: a journal that pins your memories to a map."></picture></a><a href="https://halil.works/projects/portfolio-tracker/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/portfoy-koyu.webp"><img src="img/portfoy-acik.webp" width="50%" alt="Portfolio Tracker: stocks, gold, currency and crypto in one place."></picture></a>
-</p>
+<a href="https://getarchboard.app"><img src="img/ikon-archboard.webp" width="48" height="48" align="left" alt="Archboard"></a>
+**[Archboard](https://getarchboard.app)**<br>
+Architecture diagrams that a team and its AI agents edit together, live, on one canvas.
+<br clear="left">
+
+<a href="https://zembil.halil.works"><img src="img/ikon-zembil.webp" width="48" height="48" align="left" alt="Zembil"></a>
+**[Zembil](https://zembil.halil.works)**<br>
+A native Mac terminal that drops down over every window with one key. Free and open source. &nbsp;·&nbsp; [GitHub](https://github.com/haliloncen/zembil)
+<br clear="left">
+
+<a href="https://dikiz.halil.works"><img src="img/ikon-dikiz.webp" width="48" height="48" align="left" alt="Dikiz"></a>
+**[Dikiz](https://dikiz.halil.works)**<br>
+Quick Look previews for the files macOS shows badly or not at all. Free and open source. &nbsp;·&nbsp; [GitHub](https://github.com/haliloncen/dikiz)
+<br clear="left">
+
+## Games
+
+<a href="https://cosmicchemistry.app"><img src="img/ikon-cosmic-chemistry.webp" width="48" height="48" align="left" alt="Cosmic Chemistry"></a>
+**[Cosmic Chemistry](https://cosmicchemistry.app)**<br>
+From one hydrogen atom to all 118 elements. A game based on real chemistry.
+<br clear="left">
+
+<a href="https://orbitking.app"><img src="img/ikon-orbit-king.webp" width="48" height="48" align="left" alt="Orbit King"></a>
+**[Orbit King](https://orbitking.app)**<br>
+A gravity duel. Bend three rockets around planets and black holes.
+<br clear="left">
+
+## Other apps
+
+<a href="https://getserica.com"><img src="img/ikon-serica.webp" width="48" height="48" align="left" alt="Serica"></a>
+**[Serica](https://getserica.com)**<br>
+A journal that pins your memories to a map.
+<br clear="left">
+
+<a href="https://halil.works/projects/portfolio-tracker/"><img src="img/ikon-portfolio-tracker.webp" width="48" height="48" align="left" alt="Portfolio Tracker"></a>
+**[Portfolio Tracker](https://halil.works/projects/portfolio-tracker/)**<br>
+Stocks, gold, currency and crypto in one place.
+<br clear="left">
 
 ## Work
 
